@@ -3,7 +3,7 @@
 
 package:
   name: r-taxize
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 379ebec0afd6a27da4d99428d650a2561e3c5bd444a29ddb631acdfecb66eb58
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
